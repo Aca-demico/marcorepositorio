@@ -1,0 +1,95 @@
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, 'sans-serif';
+line-height: 1.6;
+background-color: #FAFAFA;
+color: #000000;
+}
+.portada {
+background: linear-gradient(90deg, #000000, #A10000, #A10000, #000000);
+color: #fff;
+text-align: center;
+padding: 60px 20px;
+}
+.etiqueta {
+font-size: 0.9rem;
+letter-spacing: 2px;
+margin-bottom: 10px;
+}
+.portada h1 {
+margin: 0 0 10px;
+font-size: 2.2rem;
+}
+main {
+width: 90%;
+max-width: 1100px;
+margin: 0 auto;
+padding: 40px 0;
+}
+.presentacion,
+.seccion-instagram {
+margin-bottom: 40px;
+}
+.encabezado-seccion {
+text-align: center;
+margin-bottom: 30px;
+}
+.sobrelinea {
+font-size: 0.85rem;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: #666;
+}
+.grid-proyectos {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 24px;
+}
+.tarjeta-instagram {
+background-color: #fff;
+border-radius: 16px;
+padding: 20px;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.informacion-proyecto h3 {
+margin-top: 0;
+}
+.widget-instagram {
+margin-top: 20px;
+overflow: hidden;
+}
+.widget-instagram blockquote {
+margin: 0 auto !important;
+}
+.enlace-perfil {
+text-align: center;
+margin-top: 30px;
+}
+.boton-instagram {
+display: inline-block;
+background-color: #000000;
+color: #fff;
+text-decoration: none;
+padding: 12px 24px;
+border-radius: 30px;
+font-weight: bold;
+}
+.boton-instagram:hover {
+opacity: 0.9;
+}
+footer {
+text-align: center;
+padding: 20px;
+background: linear-gradient(90deg, #000000, #A10000, #A10000, #000000);color: #FBFBFB;
+}
+@media (max-width: 768px) {
+.portada h1 {
+font-size: 1.8rem;
+	}
+main {
+width: 92%;
+}
+}
